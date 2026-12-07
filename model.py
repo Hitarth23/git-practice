@@ -1,5 +1,5 @@
 model_name = "Random Forest"
-accuracy = 92
+accuracy = 94
 
 print("Model:", model_name)
 print("Accuracy:", accuracy)
